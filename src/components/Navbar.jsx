@@ -57,6 +57,7 @@ const Navbar = () => {
                 <div style={styles.links}>
                     <a href="#" style={styles.link} onClick={() => navigate('/')}>Home</a>
                     <a href="#" style={styles.link} onClick={() => navigate('/teachers')}>Teachers</a>
+                    <a href="#" style={styles.link} onClick={() => navigate('/admin')}>Admin</a>
                     <a href="#" style={styles.link}>Features</a>
                     <a href="#" style={styles.link}>About</a>
                     <a href="#" style={styles.link}>Contact</a>
