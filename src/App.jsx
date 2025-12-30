@@ -4,6 +4,8 @@ import Navbar from './components/Navbar';
 import Home from './components/Home';
 import SurveyForm from './components/SurveyForm';
 import SurveyPage from './pages/SurveyPage';
+import AdminDashboard from './pages/AdminDashboard';
+import Teachers from './pages/Teachers';
 
 function App() {
   return (
@@ -22,6 +24,8 @@ function App() {
             </>
           } />
           <Route path="/feedback" element={<SurveyPage />} />
+          <Route path="/teachers" element={<Teachers />} />
+          <Route path="/admin" element={<AdminDashboard />} />
         </Routes>
       </div>
     </Router>

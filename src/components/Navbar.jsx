@@ -45,17 +45,18 @@ const Navbar = () => {
             fontWeight: '500',
             opacity: 0.8,
             transition: 'opacity 0.2s',
-        }
+        },
     };
 
     return (
         <nav style={styles.nav}>
             <div className="container" style={styles.container}>
                 <div style={styles.logo}>
-                    Tech<span className="text-gradient">Vision</span>
+                    FCC <span className="text-gradient">THE GURUKUL</span>
                 </div>
                 <div style={styles.links}>
-                    <a href="#" style={styles.link}>Home</a>
+                    <a href="#" style={styles.link} onClick={() => navigate('/')}>Home</a>
+                    <a href="#" style={styles.link} onClick={() => navigate('/teachers')}>Teachers</a>
                     <a href="#" style={styles.link}>Features</a>
                     <a href="#" style={styles.link}>About</a>
                     <a href="#" style={styles.link}>Contact</a>
